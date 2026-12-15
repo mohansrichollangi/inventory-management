@@ -6,6 +6,7 @@ export default {
     orders: 'Orders',
     finance: 'Finance',
     demandForecast: 'Demand Forecast',
+    restocking: 'Restocking',
     companyName: 'Catalyst Components',
     subtitle: 'Inventory Management System'
   },
@@ -106,6 +107,18 @@ export default {
     title: 'Orders',
     description: 'View and manage customer orders',
     allOrders: 'All Orders',
+    submittedOrders: {
+      title: 'Submitted Orders',
+      empty: 'No restocking orders have been submitted yet',
+      loadFailed: 'Failed to load submitted orders',
+      orderNumber: 'Order Number',
+      items: 'Items',
+      totalCost: 'Total Cost',
+      orderDate: 'Order Date',
+      expectedDelivery: 'Expected Delivery',
+      leadTime: 'Lead Time',
+      days: '{count} days'
+    },
     totalOrders: 'Total Orders',
     totalRevenue: 'Total Revenue',
     avgOrderValue: 'Avg Order Value',
@@ -164,6 +177,33 @@ export default {
       vendor: 'Vendor',
       date: 'Date',
       amount: 'Amount'
+    }
+  },
+
+  // Restocking
+  restocking: {
+    title: 'Restocking',
+    description: 'Set a budget and restock items with the strongest forecasted demand growth',
+    budget: 'Budget',
+    budgetSlider: 'Available budget',
+    spent: 'Estimated Spend',
+    remaining: 'Remaining',
+    leadTime: 'Delivery Lead Time',
+    days: '{count} days',
+    recommendedItems: 'Recommended Items',
+    empty: 'This budget does not cover any recommended items. Increase the budget to see recommendations.',
+    placeOrder: 'Place Order',
+    submitting: 'Submitting...',
+    loadFailed: 'Failed to load recommendations',
+    orderFailed: 'Failed to submit order',
+    orderSuccess: 'Order {orderNumber} submitted. Expected delivery: {date}.',
+    table: {
+      sku: 'SKU',
+      name: 'Item',
+      quantity: 'Quantity',
+      unitCost: 'Unit Cost',
+      lineTotal: 'Line Total',
+      leadTime: 'Lead Time'
     }
   },
 
